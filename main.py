@@ -1,8 +1,8 @@
 import os
 
 MESSAGE = (
-    "Reminder: the person in this mirror is responsible for "
-    "the haircut and the life choices."
+    "Good morning: the mirror has seen your dance rehearsals and has chosen, "
+    "kindly, to say nothing."
 )
 
 
